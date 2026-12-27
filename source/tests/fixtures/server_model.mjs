@@ -239,7 +239,15 @@ const context = vm.createContext({
 });
 
 const source = fs.readFileSync(process.env.LITAKOVA_SERVER_SOURCE || new URL("../../Code.gs", import.meta.url), "utf8");
-vm.runInContext(source, context, {filename: "Код.gs"});
+// Every model run uses an in-memory spreadsheet, even when the release
+// source has already been connected to its production Google spreadsheet.
+const spreadsheetDeclaration = /^const SPREADSHEET_ID = ['"][^'"]+['"];$/m;
+assert.match(source, spreadsheetDeclaration, "Expected a spreadsheet ID declaration");
+const isolatedSource = source.replace(
+  spreadsheetDeclaration,
+  'const SPREADSHEET_ID = ' + JSON.stringify(BACKEND_SPREADSHEET_ID) + ';'
+);
+vm.runInContext(isolatedSource, context, {filename: "Код.gs"});
 
 
 function publicRows(sheet){return [['ПІБ курсанта','Правильних','Неправильних','Час проходження','Правильних, %','Тест','_ID курсанта','_ID результату','Стан перевірки','Набрано балів','Максимум балів','Підсумковий бал, %','Група','Дата завершення','Результат'],...Array.from(context.publicRowsFromSheet_(sheet),row=>Array.from(row))];}
