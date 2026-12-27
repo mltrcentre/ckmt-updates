@@ -8,8 +8,8 @@
  */
 
 const SPREADSHEET_ID = '1g8SI_q5TONGKdNMm9tSfiJC12B0Y5eNwP7fqh4VsUQk';
-const OWNER_SETUP_INVITE_HASH = 'e53e9458960e4de7c6b680940047aa75fbdc70bd1580933e89d79368bdf9fccf';
-const OWNER_SETUP_INVITE_UNTIL = 1798467002612;
+const OWNER_SETUP_INVITE_HASH = '3d000ee5799685e4ae136830e3567c7ca1548322728dff74751c77064bad26a4';
+const OWNER_SETUP_INVITE_UNTIL = 1798467337104;
 const OWNER_SETUP_LOGIN = 'WindRoy';
 const API_VERSION = 26;
 const PUBLIC_SYNC_COLUMN = 27;
@@ -144,7 +144,7 @@ function doGet() {
     ok: true,
     service: 'ЦК МТ',
     version: API_VERSION,
-    serverBuild: 'pc-api26-93d098a59f7c1e8a',
+    serverBuild: 'pc-api26-03f7593610f9e970',
     resultDeletion: true,
     deletedAttemptRetakes: true,
     individualRetakes: true,
