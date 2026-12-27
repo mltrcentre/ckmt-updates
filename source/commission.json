@@ -11,13 +11,13 @@
   "version": "1.0.0",
   "versionCode": 1,
   "signing": {
-    "certificateSha256": null
+    "certificateSha256": "df9ac40ebe10948e6bbac6e41850219659df27df489d7ac509972ed91ccaa33d"
   },
   "cloud": {
     "scriptId": null,
     "deploymentId": null,
     "webAppUrl": null,
-    "spreadsheetId": null
+    "spreadsheetId": "1g8SI_q5TONGKdNMm9tSfiJC12B0Y5eNwP7fqh4VsUQk"
   },
   "upstream": {
     "repository": "https://github.com/windroye590-create/litakova-updates",
