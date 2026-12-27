@@ -1,0 +1,43 @@
+name: Import verified CKMT source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ckmt-initial-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'mltrcentre/ckmt-updates' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Validate and extract the initial source archive
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          import hashlib, json
+          archive = Path('CKMT-source-import.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == 'e70ae1af695b3812d2e6eeb59c9952b53f12925085d1bb21514fb775ce6d9c79'
+          with ZipFile(archive) as z:
+              assert len(z.infolist()) == 508 and z.testzip() is None
+              assert json.loads(z.read('commission.json'))['repository'] == 'mltrcentre/ckmt-updates'
+              for entry in z.infolist():
+                  p = PurePosixPath(entry.filename)
+                  assert not p.is_absolute() and '..' not in p.parts and '.git' not in p.parts
+                  assert p.parts[0] != '.github' and not Path(entry.filename).exists()
+                  assert not entry.is_dir() and ((entry.external_attr >> 16) & 0o170000) in (0, 0o100000)
+              z.extractall('.')
+          PY
+          python3 source/tests/ckmt_identity.py
+      - name: Commit the independent source tree
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm CKMT-source-import.zip
+          git add .
+          git diff --cached --stat
+          git commit -m 'Extract verified CKMT 1.0.0 source tree'
+          git push origin HEAD:main
