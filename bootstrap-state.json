@@ -1,5 +1,7 @@
 {
   "commission": "ckmt",
-  "phase": "script_created",
-  "scriptUrl": "https://script.google.com/home/projects/1Kih5inQXrtRWvcCD34wVSjLfxCVb3wh8I83Z_O0ygxldP9EA62_ZrINS/edit"
+  "phase": "source_pending",
+  "scriptUrl": "https://script.google.com/home/projects/1Kih5inQXrtRWvcCD34wVSjLfxCVb3wh8I83Z_O0ygxldP9EA62_ZrINS/edit",
+  "previousSourceSha256": null,
+  "sourceSha256": "e7b4d14c0da8c9c264b3edc62e3258796db32cc9e5d10e0c22c0b42711754afb"
 }

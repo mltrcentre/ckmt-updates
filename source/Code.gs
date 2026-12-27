@@ -7,9 +7,9 @@
  * версію того самого веб-додатка. Повторне налаштування не потрібне.
  */
 
-const SPREADSHEET_ID = 'CKMT_DATABASE_NOT_CONNECTED';
-const OWNER_SETUP_INVITE_HASH = '';
-const OWNER_SETUP_INVITE_UNTIL = 0;
+const SPREADSHEET_ID = '1g8SI_q5TONGKdNMm9tSfiJC12B0Y5eNwP7fqh4VsUQk';
+const OWNER_SETUP_INVITE_HASH = 'e53e9458960e4de7c6b680940047aa75fbdc70bd1580933e89d79368bdf9fccf';
+const OWNER_SETUP_INVITE_UNTIL = 1798467002612;
 const OWNER_SETUP_LOGIN = 'WindRoy';
 const API_VERSION = 26;
 const PUBLIC_SYNC_COLUMN = 27;
@@ -144,7 +144,7 @@ function doGet() {
     ok: true,
     service: 'ЦК МТ',
     version: API_VERSION,
-    serverBuild: 'pc-api26-6de599fea51f2fde',
+    serverBuild: 'pc-api26-93d098a59f7c1e8a',
     resultDeletion: true,
     deletedAttemptRetakes: true,
     individualRetakes: true,
