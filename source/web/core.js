@@ -17,7 +17,7 @@ export function createHostWindow({local,beacon,key,windowId,alive,updating}){
   }
  };
 }
-export const CLOUD_URL='https://ckmt.invalid/not-configured';
+export const CLOUD_URL='https://script.google.com/macros/s/AKfycby9eUhM9tyt2etKNywOXSMAIwkb1HjMTkLjup-iNmJ7QoBKFe-poJkMvxvPFD995bUQwQ/exec';
 export const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const id=v=>String(v??'');
 export const LIST_PAGE_SIZE=50;
