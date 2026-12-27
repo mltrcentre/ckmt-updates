@@ -1,0 +1,18 @@
+{
+  "scriptId": null,
+  "deploymentId": null,
+  "webAppUrl": null,
+  "spreadsheetId": null,
+  "apiVersion": 26,
+  "ownerEmail": "mltr.centre@gmail.com",
+  "requiredCapabilities": [
+    "singleAttempt",
+    "resultDeletion",
+    "privateLocalStorage",
+    "trainingResume",
+    "examRecovery",
+    "multipleChoice",
+    "writtenTests"
+  ],
+  "claspVersion": "3.4.1"
+}

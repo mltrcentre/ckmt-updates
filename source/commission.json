@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ckmt",
+  "name": "ЦК МТ",
+  "ownerEmail": "mltr.centre@gmail.com",
+  "developerName": "Розробник",
+  "developerLogin": "WindRoy",
+  "repository": "mltrcentre/ckmt-updates",
+  "storageDirectory": "CKMTKomisiiaPC",
+  "executableName": "CKMT-Komisiia-PC.exe",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "signing": {
+    "certificateSha256": null
+  },
+  "cloud": {
+    "scriptId": null,
+    "deploymentId": null,
+    "webAppUrl": null,
+    "spreadsheetId": null
+  },
+  "upstream": {
+    "repository": "https://github.com/windroye590-create/litakova-updates",
+    "commit": "d5ce1a94a823e23562cd0c4509f74f30c77dc1b7",
+    "version": "1.2.71",
+    "sourceZipSHA256": "192b0e51e32f3ceecf89280766e163e56eedd0df6cbafbd10ba838b781633a63"
+  }
+}

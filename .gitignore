@@ -1,0 +1,9 @@
+source/build/
+source/verification/
+source/node_modules/
+__pycache__/
+*.p12
+*.pfx
+*.key
+.clasprc.json
+.env
