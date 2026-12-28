@@ -1,6 +1,6 @@
 {
   "name": "ckmt-komisiia-pc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -47,5 +47,5 @@
     "playwright": "1.62.1"
   },
   "executableName": "CKMT-Komisiia-PC.exe",
-  "versionCode": 1
+  "versionCode": 2
 }
